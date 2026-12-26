@@ -60,6 +60,10 @@ difference and it will automatically save.
 Height adjustment applies to standard 192-line games. Games using 224 or
 240 lines keep their native height.
 
+## Coming Soon !! FM Sound & Mouse Gun
+
+
+
 ## Cartridge compatibility
 
 The loader supports 8 KiB mirrored ROMs, 48 KiB ROMs, and power-of-two ROMs
