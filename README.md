@@ -11,7 +11,6 @@ A collection of alternative FPGA cores built and ported for the **ZX Spectrum Ne
 | **`NEXTG64`** | Commodore 64 | Copy folder to `c:/machines/NEXTG64/` |
 | **`NEXTGBOY`** | Nintendo Game Boy | Copy folder to `c:/machines/NEXTGBOY/` |
 | **`NEXTGSMS`** | Sega Master System | Copy folder to `c:/machines/NEXTGSMS/` |
-| **`[OTHER_FOLDER]`** | [System Name] | [Add any extra cores from your repo here] |
 
 ## Hardware Compatibility
 
