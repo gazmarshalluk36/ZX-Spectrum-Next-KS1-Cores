@@ -1,4 +1,4 @@
-# NEXTGSMS for ZX Spectrum Next KS1 15Khz CRT
+# NEXTGSMS for ZX Spectrum Next KS1 15Khz CRT & HDMI
 
 NEXTGSMS is a Sega Master System FPGA core for the ZX Spectrum Next KS1. It
 boots into a FAT32 SD card browser for `.sms` cartridges and supports PAL and
@@ -42,6 +42,9 @@ for Player 1.
 
 Press **O**, then **V** in the browser. PAL and NTSC start at native game
 size unless there is a saved profile for the selected mode.
+
+Boots natively into HDMI mode, press **D** to change to CRT, you will see the
+difference and it will automatically save.
 
 | Control | Action |
 | --- | --- |
