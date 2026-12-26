@@ -1,4 +1,4 @@
-# NEXTGSMS for ZX Spectrum Next KS1
+# NEXTGSMS for ZX Spectrum Next KS1 CRT
 
 NEXTGSMS is a Sega Master System FPGA core for the ZX Spectrum Next KS1. It
 boots into a FAT32 SD card browser for `.sms` cartridges and supports PAL and
