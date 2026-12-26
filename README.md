@@ -20,7 +20,7 @@ A collection of alternative FPGA cores built and ported for the **ZX Spectrum Ne
 ## Installation & Flashing Instructions
 
 1. **Copy Core Files:** Copy the desired core folder (containing `core.bit` and `core.cfg`) into the `c:/machines/` directory on your ZX Spectrum Next SD card (for example: `c:/machines/NEXTGBOY/core.bit`).
-2. ****NO roms or bios needed**.
+2. **No roms or bios needed**.
 3. **Open the Core Menu:** Power on or hard-reset your Next while holding down the **`C`** key (or press **`C`** at the boot menu) to open the Flash/Core configuration screen.
 4. **Flash to an Extra Slot:** Select an available user slot (**Slots 8–31**—do not overwrite Slots 0–7), point it to your `core.bit` file, and confirm flashing.
 5. **Launch the Core:** Reboot and select the core from the boot menu (`Space` during boot) or switch to it from NextBASIC using the `.CORE` dot command.
