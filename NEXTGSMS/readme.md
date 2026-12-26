@@ -65,11 +65,7 @@ from 16 KiB to 1 MiB with standard Sega banking. It also accepts an optional
 
 ## Source and licenses
 
-[Download the corresponding ISE source ZIP](source/NEXTGSMS-KS1-STEADY-PAGING-ISE.zip).
-Extract it and open `ise/NEXTGSMS_KS1.xise` in Xilinx ISE 14.7. The package
-contains the HDL, constraints, launcher firmware source, and build files.
-
 The upstream source and license notices are in `upstream/` in the archive,
 including the GPLv3 text in `upstream/COPYING`. Upstream components include
-the T80 Z80 core and JosÃ© Tejada GÃ³mez's JT89 sound core. See the source
+the T80 Z80 core and Jose Tejada Gomez's JT89 sound core. See the source
 headers for copyright and licensing details.
